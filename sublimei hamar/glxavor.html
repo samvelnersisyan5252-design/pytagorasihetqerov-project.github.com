@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Պյութագորասի հետքերով</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--light);
+            background: radial-gradient(circle at top right, #eef2ff, #f8fafc);
+            color: var(--dark);
+            line-height: 1.6;
+            padding-top: 80px;
+        }
+
+        /* --- MODERN NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            height: 90px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 1.7rem;
+            color: var(--primary);
+            letter-spacing: -1px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2.5rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            transition: 0.3s;
+            font-weight: 600;
+            font-size: 0.95rem;
+            opacity: 0.8;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 4rem 10%;
+            min-height: 80vh;
+            gap: 2rem;
+        }
+
+        .hero-content {
+            flex: 1;
+            max-width: 600px;
+        }
+
+        .hero-content h1 {
+            font-size: 3.8rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+            color: var(--dark);
+            background: linear-gradient(to right, #0f172a, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            color: var(--gray);
+            margin-bottom: 2.5rem;
+        }
+
+        /* --- STYLISH BUTTON --- */
+        .cta-button {
+            background: var(--primary);
+            color: white;
+            padding: 1.1rem 2.2rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+        }
+
+        .cta-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.4);
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.5s ease;
+        }
+
+        .hero-image img:hover {
+            transform: scale(1.02) rotate(1deg);
+        }
+
+        /* --- MODERN FOOTER --- */
+        footer {
+            background: white;
+            padding: 60px 10% 30px;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            margin-top: 4rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-about h3 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-about p {
+            color: var(--gray);
+            max-width: 350px;
+        }
+
+        .footer-links h4 {
+            color: var(--dark);
+            margin-bottom: 1.2rem;
+            font-weight: 700;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links ul li a {
+            text-decoration: none;
+            color: var(--gray);
+            transition: 0.3s;
+            font-size: 0.95rem;
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--primary);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(0, 0, 0, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 968px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 2rem;
+            }        
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+                text-align: center;
+            }
+            .footer-about p {
+                margin: 0 auto;
+            }
+            .footer-bottom {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="glxavor.html" class="logo">Պյութագորասի հետքերով</a>
+    <ul class="nav-links">
+        <li><a href="glxavor.html">Գլխավոր</a></li>
+        <li><a href="about.html">Մեր մասին</a></li>
+        <li><a href="xndirner.html">Խնդիրներ</a></li>
+    </ul>
+</nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Կենսագրություն</h1>
+            <p>Կարևոր է իմանալ ոչ միայն նրա հայտնագործությունների մասին</p>
+            <a href="kensagrutyun.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgjjitLBJZsNMuWl0FfenRlmSF_6wVJkw0Gdc-6RQilXi2SvnHhe_Ve6xWCAm3w5yMwXJ15pfA9g4U3PAEQRLC2ygAHeRAXqGv1QzEPOE&s=10" alt="Pythagoras">
+        </div>
+    </header>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Երաժշտության տեսություն</h1>
+            <p>Բացահայտեք, թե ինչպես է Պյութագորասը թվերի միջոցով ստեղծել երաժշտական հարմոնիայի հիմունքները:</p>
+            <a href="erg.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjspbzVFaicDMgg9e-iDB4oKguQmk8f0AmPevVfgAYqfugqKz5NXb9xwkxnQb8ZbhKjK6TgcHs70jiwxgZc8o01Jd4V3N6CtMpILnMLDPiAeTKQ2K6vaHgiuL-njhs54L5CKEqYzcWZbTPHPJ4wZVmE1g5oavQOUHb8PtGnydHag0t2zzO_JbIk3bv6-VD8/s1024/image.jpg" alt="Music Theory">
+        </div>
+    </header>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Պյութագորասի խորհուրդը քեզ</h1>
+            <p>Լավ կլինի նայես</p>
+            <a href="xorhurd.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+             </div>
+    </header>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Պյութագորասի հակադարձման թեորեմ</h1>
+            <p>Իմացիր նրա թեորեմի մասին</p>
+            <a href="hakadardz.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://cdn-cms.orchidsinternationalschool.com/media/Screenshot-2025-09-02-at-14.48.12.webp" alt="Theorem">
+        </div>
+    </header>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Պյութագորասի գավաթ</h1>
+            <p>Իմացիր նրա գավաթի մասին</p>
+            <a href="gavat.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://img.mouzakisvillas.gr/pythagoras-cup.jpg" alt="Pythagoras Cup">
+        </div>
+    </header>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Պյութագորասի դպրոց</h1>
+            <p>Իմացիր նրա դպրոցի մասին</p>
+            <a href="dproc.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://img.freepik.com/premium-vector/minimalist-education-line-art-icon-logo-symbol_925376-267917.jpg" alt="School">
+        </div>
+    </header>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-about">
+                <h3>Պյութագորասի հետքերով</h3>
+                <p>Կայքի ստեղծող՝ Սամվել Ներսիսյան</p>
+                 <p>Շնորհակալություն կայքը այցելելու համար</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Նավարկություն</h4>
+                <ul>
+                    <li><a href="glxavor.html">Գլխավոր</a></li>
+                    <li><a href="about.html">Մեր մասին</a></li>
+                    <li><a href="xndirner.html">Խնդիրներ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Տեխնիկական թիմ VIIIա</h4>
+                <ul>
+                    <li><a>Վարդուհի Հովհաննիսյան (ուս.)</a></li>
+                    <li><a>Ժիրայր Կարախանյան</a></li>
+                    <li><a>Լիլիթ Պյազյան</a></li>
+                    <li><a>Լիլյա Մկրտչյան</a></li>
+                    <li><a>Րաֆֆի Հակոբյան</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Բոլոր իրավունքները պաշտպանված են:</p>
+            <p>SN</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Երաժշտության տեսություն</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #eef2ff, var(--light));
+            color: var(--dark);
+            line-height: 1.7;
+            padding: 120px 10% 40px;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            height: 75px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        /* --- CONTAINER --- */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--primary); }
+        p { font-size: 1.15rem; color: var(--skyblue); margin-bottom: 1.5rem; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 2rem;
+            padding: 0.9rem 2rem;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            transform: translateX(-5px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+ <nav>
+    <a href="glxavor.html" class="logo">Պյութագորասի հետքերով</a>
+    <ul class="nav-links">
+        <li><a href="glxavor.html">Գլխավոր</a></li>
+        <li><a href="about.html">Մեր մասին</a></li>
+        <li><a href="xndirner.html">Խնդիրներ</a></li>
+    </ul>
+</nav>
+
+    <div class="container">
+        <h1>Դժվար խնդիրներ</h1>
+       <p>1)Քառակուսու ներսում վերցված է M կետ այնպես, որ MA = 1, MB = 2, MC = 3։ Գտնել քառակուսու կողմը։</p>
+       <p>2)Գտնել ուղղանկյունանիստի կողերը (a, b, c), եթե հայտնի է, որ նրա բոլոր նիստերի անկյունագծերը ամբողջ թվեր են (d_1, d_2, d_3)։ Սա նշանակում է լուծել հետևյալ համակարգը բնական թվերով.</p>
+       <p>3)Ուղղանկյուն եռանկյան ներքնաձիգի վրա տարված բարձրությունը $h$ է, իսկ ներքնաձիգը՝ c։ Ապացուցեք, որ եռանկյունը գոյություն ունի միայն այն դեպքում, երբ h =< c/2 ։ Իսկ եթե h = 2/5 c, գտնել էջերի հարաբերությունը։</p>              
+       <p>4)Գտնել բոլոր այն ուղղանկյուն եռանկյունները, որոնց կողմերը հաջորդական ամբողջ թվեր են։ Այնուհետև փորձիր գտնել ուղղանկյուն եռանկյուն, որի կողմերը թվաբանական պրոգրեսիա են կազմում</p>     
+       <p>5)Երեք իրար շոշափող շրջանագծեր դրված են ուղղի վրա։ Երկու մեծ շրջանագծերի շառավիղները R_1 և R_2 են։ Նրանց արանքում գտնվող փոքր շրջանագծի շառավիղը r է։ Ապացուցեք, որ.</p>
+       <p>6)Գտնել բնական թվերի բոլոր այն քառյակները (a, b, c, d), որոնց համար a^2 + b^2 + c^2 = d^2, որտեղ a, b, c կողերով ուղղանկյունանիստի մարմնային անկյունագիծը d է։ Գտնել ամենափոքր այդպիսի քառյակը, որտեղ բոլոր թվերը տարբեր են։</p>
+       <p>7)Ուղղանկյուն եռանկյան էջերին տարված մեդիանները հավասար են m_a և m_b։ Ապացուցեք, որ ներքնաձիգը (c) կարելի է արտահայտել հետևյալ կերպ.4(m_a^2 + m_b^2) = 5c^2</p>  
+       <p>8)Ուղղանկյուն սեղանի կողմերն են a և b։ Գնդակը բաց են թողնում անկյունից 45 աստիճան անկյան տակ։ Քանի՞ անգամ այն կբախվի պատերին, մինչև կհասնի մյուս անկյունը (ենթադրելով, որ բախման անկյունը հավասար է անդրադարձման անկյանը)։ Ինչպե՞ս է սա կապված Պյութագորասի թեորեմի հետ կոորդինատային հարթության վրա։</p>     
+       <p>9)Տրված է կամայական ABC եռանկյուն (C անկյունը սուր է)։ A գագաթից տարված է AD բարձրությունը։ Օգտագործելով Պյութագորասի թեորեմը երկու ստացված ուղղանկյուն եռանկյունների համար (ABD և ACD), ապացուցեք, որ c^2 = a^2 + b^2 - 2ab \cos(C)։</p>
+       <p>10)Ապացուցեք, որ գոյություն չունեն բնական a, b, c թվեր, որոնք բավարարում են a^4 + b^4 = c^4 հավասարմանը։</p>
+
+  
+
+
+
+
+        <a href="xndirner.html" class="back-btn">← Հետ վերադառնալ</a>
+    </div>
+
+</body>
+</html>

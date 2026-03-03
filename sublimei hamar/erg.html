@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Երաժշտության տեսություն</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #eef2ff, var(--light));
+            color: var(--dark);
+            line-height: 1.7;
+            padding: 120px 10% 40px;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            height: 75px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        /* --- CONTAINER --- */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--primary); }
+        p { font-size: 1.15rem; color: var(--skyblue); margin-bottom: 1.5rem; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 2rem;
+            padding: 0.9rem 2rem;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            transform: translateX(-5px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+ <nav>
+    <a href="glxavor.html" class="logo">Պյութագորասի հետքերով</a>
+    <ul class="nav-links">
+        <li><a href="glxavor.html">Գլխավոր</a></li>
+        <li><a href="about.html">Մեր մասին</a></li>
+        <li><a href="xndirner.html">Խնդիրներ</a></li>
+    </ul>
+</nav>
+
+    <div class="container">
+        <h1>Պյութագորասի երաժշտական հայտնագործությունը</h1>
+        <p>Պյութագորասը և նրա հետևորդները առաջինն էին, որ բացահայտեցին երաժշտության և մաթեմատիկայի միջև գոյություն ունեցող խորը կապը։ Ըստ լեգենդի, անցնելով դարբնոցի կողքով, Պյութագորասը նկատել է, որ տարբեր չափսերի մուրճերի հարվածները տարբեր հնչյուններ են առաջացնում, որոնք միասին ներդաշնակ են հնչում։Ահա նրա հիմնական երաժշտական հայտնագործությունների սեղմագիրը.1. Թվային հարաբերակցությունների տեսությունըՊյութագորասը հայտնաբերեց, որ երաժշտական միջակայքերը (ինտերվալները) կարող են արտահայտվել պարզ թվային հարաբերություններով։ Օգտագործելով մոնոխորդը (մեկ լար ունեցող գործիք), նա ապացուցեց, որ լարի երկարության կրճատումը որոշակի համամասնությամբ փոխում է ձայնի բարձրությունը.Օկտավա (1:2): Եթե լարի երկարությունը կիսում ենք, ստացվում է նույն հնչյունը՝ մեկ օկտավա բարձր։Կվինտա (2:3): Լարի $2/3$ մասը հնչեցնելիս ստացվում է մաքուր կվինտա։Կվարտա (3:4): Լարի $3/4$ մասը տալիս է մաքուր կվարտա։2. Պյութագորասյան լարվածքԱյս հարաբերությունների հիման վրա նա ստեղծեց մաթեմատիկորեն հաշվարկված առաջին երաժշտական գամման։ Այն կառուցված էր բացառապես մաքուր կվինտաների հաջորդականության վրա։ Սա հիմք դարձավ արևմտյան երաժշտական համակարգի զարգացման համար հազարավոր տարիներ շարունակ։3. «Ոլորտների երաժշտությունը» (Musica Universalis)Պյութագորասի համար երաժշտությունը միայն արվեստ չէր, այլ տիեզերական օրենք։ Նա հավատում էր, որ մոլորակները և աստղերը շարժվելիս արձակում են անլսելի, բայց ներդաշնակ հնչյուններ։ Ըստ նրա՝ Տիեզերքը կառուցված է նույն մաթեմատիկական սկզբունքներով, ինչ երաժշտական ակորդը։Ինչու է սա կարևորԱյս հայտնագործությամբ Պյութագորասը ցույց տվեց, որ գեղեցկությունը և ներդաշնակությունը քաոսային չեն, այլ ունեն հստակ մաթեմատիկական հիմք։ Սա առաջին քայլն էր դեպի ժամանակակից ակուստիկայի և երաժշտության տեսության ստեղծումը։Հետաքրքիր փաստ. Պյութագորասականներն օգտագործում էին երաժշտությունը նաև բժշկության մեջ՝ հավատալով, որ որոշակի մելոդիաներ կարող են բուժել հոգին և մարմինը (երաժշտական թերապիայի սկիզբը):</p>
+
+        
+
+  
+
+        <a href="glxavor.html" class="back-btn">← Հետ վերադառնալ</a>
+    </div>
+
+</body>
+</html>

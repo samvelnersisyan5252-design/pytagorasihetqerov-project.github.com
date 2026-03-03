@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Երաժշտության տեսություն</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #eef2ff, var(--light));
+            color: var(--dark);
+            line-height: 1.7;
+            padding: 120px 10% 40px;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            height: 75px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        /* --- CONTAINER --- */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--primary); }
+        p { font-size: 1.15rem; color: var(--skyblue); margin-bottom: 1.5rem; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 2rem;
+            padding: 0.9rem 2rem;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            transform: translateX(-5px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Պյութագորաս</a>
+        <ul class="nav-links">
+            <li><a href="glxavor.html">Գլխավոր</a></li>
+            <li><a href="about.html">Մեր մասին</a></li>
+              <li><a href="xndirner.html">Խնդիրներ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Պյութագորասի դպրոցը</h1>
+        <p>Պյութագորասի դպրոցը (կամ Պյութագորասյան միաբանությունը) ոչ միայն փիլիսոփայական ուղղություն էր, այլև իսկական հոգևոր-քաղաքական եղբայրություն, որը հիմնվել է մ.թ.ա. 6-րդ դարում Հարավային Իտալիայի Կրոտոն քաղաքում։Ահա այս արտասովոր դպրոցի հիմնական սկզբունքներն ու ժառանգությունը.
+1. «Ամեն ինչ թիվ է»
+Պյութագորասականների գլխավոր հայտնագործությունն այն էր, որ աշխարհի հիմքում ընկած են թվերը։ Նրանք հավատում էին, որ տիեզերքը ներդաշնակ է, քանի որ այն կառուցված է մաթեմատիկական օրենքներով։
+Երաժշտություն: Նրանք առաջինն էին, որ հայտնաբերեցին կապը թվային հարաբերակցությունների և երաժշտական ինտերվալների միջև։Երկրաչափություն: Հայտնի Պյութագորասի թեորեմը (a^2 + b^2 = c^2) դպրոցի ամենամեծ ձեռքբերումներից է, թեև այն հայտնի էր նաև ավելի հին քաղաքակրթություններին։ 2. Կենցաղը և կանոնները
+Դպրոցն ուներ խիստ, գրեթե կրոնական կանոնակարգ։ Անդամները բաժանվում էին երկու խմբի.
+Ակուսմատիկներ: Նորեկներ, ովքեր միայն լսում էին ուսուցչին և պահպանում էին լռության ուխտ (երբեմն մինչև 5 տարի)։
+Մաթեմատիկներ: Ավելի բարձր աստիճանի գիտնականներ, ովքեր խորանում էին գիտության գաղտնիքների մեջ։Հետաքրքիր փաստեր կենցաղից.
+Նրանք քարոզում էին բուսակերություն (հավատում էին հոգիների վերաբնակեցմանը)։
+Ունեին ընդհանուր սեփականություն։
+Կանայք ևս կարող էին անդամակցել դպրոցին, ինչն այն ժամանակի համար հեղափոխական էր։
+3. Տիեզերագիտություն
+Պյութագորասականները առաջիններից էին, որ առաջ քաշեցին այն միտքը, որ Երկիրը գնդաձև է և պտտվում է ինչ-որ «կենտրոնական կրակի» շուրջ (թեև դեռ ոչ Արևի)։ Նրանք տիեզերքն անվանում էին «Կոսմոս», որը հունարեն նշանակում է «կարգ» կամ «գեղեցկություն»։ Պյութագորասականների ազդեցությունը քաղաքականության վրա այնքան մեծացավ, որ տեղի բնակիչները ապստամբեցին նրանց դեմ և հրկիզեցին դպրոցի շենքերը։ Սակայն նրանց գաղափարները հետագայում հիմք դարձան </p>
+
+        
+
+  
+
+        <a href="glxavor.html" class="back-btn">← Հետ վերադառնալ</a>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Երաժշտության տեսություն</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6366f1;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray: #64748b;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #eef2ff, var(--light));
+            color: var(--dark);
+            line-height: 1.7;
+            padding: 120px 10% 40px;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 10%;
+            height: 75px;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            color: var(--primary);
+            font-size: 1.7rem;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: 0.3s;
+            opacity: 0.8;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            opacity: 1;
+        }
+
+        /* --- CONTAINER --- */
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+            animation: fadeIn 0.6s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 800; margin-bottom: 1.5rem; color: var(--primary); }
+        p { font-size: 1.15rem; color: var(--skyblue); margin-bottom: 1.5rem; }
+
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 2rem;
+            padding: 0.9rem 2rem;
+            background: var(--dark);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .back-btn:hover {
+            background: var(--primary);
+            transform: translateX(-5px);
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">Պյութագորաս</a>
+        <ul class="nav-links">
+            <li><a href="glxavor.html">Գլխավոր</a></li>
+            <li><a href="about.html">Մեր մասին</a></li>
+              <li><a href="xndirner.html">Խնդիրներ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Պյութագորասի Կենսագրությունը</h1>
+        <p>Պյութագորասը ծնվել է մ.թ.ա. 586թ.։ Նա հայտնի հույն գիտնական է, մաթեմատիկոս և փիլիսոփա։ Պյութագորասը ծնվել է Սամոս կղզում, Փոքր Ասիայի ափի մոտ։ Պյութագորասը երիտասարդ տարիքում ՝ Պոլիկրատեսի դաժան կառավարությունից փախչել է և լքել հարազատ քաղաքը։ Պյութագորասի կյանքի և գործունեության մասին քիչ բան է հայտնի։ Հասուն տարիքում նա Հունաստանից տեղափոխվել է Հարավային Իտալիայի Կրոտոն քաղաքը և հիմնադրել դպրոց, որը կոչվել է «Պյութագորասյան միություն»:
+
+
+Իր զարգացրած փիլիսոփայական ուսմունքում Պյութագորասն ամեն ինչի հիմքը համարել է թվերը, որոնց վերագրել է խորհրդապաշտական և կենսական իմաստները: Հետագայում այդ ուսմունքը զարգանալով վերածվել է փիլիսոփայական ուղղության, որը հայտնի է իբրև պյութագորասականություն: Պյութագրոասը հայտնի է որպես <<Թվերի հայր>> և շատ մեծ ազդեցություն է թողել մ.թ.ա. 6-րդ դարի փիլիսոփայական և կրոնական ուսմունքներում։Մաթեմատիկայի բնագավառում Պյութագորասի անվան հետ են կապված ապացուցման մեթոդի ներմուծումը երկրաչափության մեջ, երկրաչափական թվաբանության ստեղծումը, խնդիրների մշակումը, զույգ ու կենտ, հասարակ, պարզ, բաղադրյալ և կատարյալ թվերի մասին ուսմունքը:
+
+
+Դեռ հին ժամանակներից բացահայտվել է մի նշանավոր առնչություն ուղղանկյուն եռանկյան ներքնաձիգի և էջերի միջև: Պյութագորասին է պատկանում այն հայտնի թեորեմի ապացուցումը, որը կապ է հաստատում ուղղանկյուն եռանկյան կողմերի միջև: Թերորեմը ձևակերպվում է այսպես, որ ուղղանկյան եռանկյան ներքնաձիգի քառակուսին հավասար է էջերի քառակուսիների գումարին: Այդ թեորեմը թեև կապվում է Պյութագորասի անվան հետ, այն հայտնի է եղել նախքան Պյութագորասը: Բաբելոնյան ժամանակարջանում Պյութագորասից դեռևս 1200 տարի առաջ հիշատակվել է այդ թեորեմը:
+
+
+Հնարավոր է, որ դրա ապացուցումը այն ժամանակներում չեն իմացել, իսկ ներքնաձիգի և էջերի միջև կապը բացահայտվել է չափումներով: Որոշ պատմաբաններ կարծում են, որ այդ նամավոր թեորեմը ապացուցել են Պյութագորասի հետևորդները և այն անվանել իրենց մեծ ուսուցչի պատվին, սակայն հնարավոր է, որ այդ թեորեմի ապացուցումը գտել է հենց Պյութագորասը: Դարերի ընթացքում գտել են Պյութագորասի թեորեմի տարբեր ապացուցումներ: Պյութագորասը մահացել է մոտավորապես մ.թ.ա. 495թ.:</p>
+
+        <a href="glxavor.html" class="back-btn">← Հետ վերադառնալ</a>
+    </div>
+
+</body>
+</html>

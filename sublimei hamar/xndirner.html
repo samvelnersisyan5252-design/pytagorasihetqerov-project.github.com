@@ -1,0 +1,204 @@
+    <!DOCTYPE html>
+    <html lang="hy">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Պյութագորասի հետքերով</title>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700;800&display=swap" rel="stylesheet">
+        
+        <style>
+            :root {
+                --primary: #6366f1;
+                --primary-dark: #4f46e5;
+                --dark: #0f172a;
+                --light: #f8fafc;
+                --gray: #64748b;
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: 'Inter', sans-serif;
+                background-color: var(--light);
+                background: radial-gradient(circle at top right, #eef2ff, #f8fafc);
+                color: var(--dark);
+                line-height: 1.6;
+                padding-top: 80px;
+            }
+
+            /* --- MODERN NAVIGATION --- */
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0 10%;
+                height: 90px;
+                background:rgba(99, 102, 241, 0.95) color:pink;
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+                position: fixed;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 1000;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            }
+
+            .logo {
+                font-weight: 800;
+                font-size: 1.7rem;
+                color: var(--primary);
+                letter-spacing: -1px;
+                text-decoration: none; /* Որպեսզի հղումը չընդգծվի */
+            }
+
+            .nav-links {
+                list-style: none;
+                display: flex;
+                gap: 2.5rem;
+            }
+
+            .nav-links a {
+                text-decoration: none;
+                color: var(--dark);
+                transition: 0.3s;
+                font-weight: 600; /* Մի փոքր ավելի հաստ՝ about-ի նման */
+                font-size: 0.95rem;
+                opacity: 0.8;
+            }
+
+            .nav-links a:hover {
+                color: var(--primary);
+                opacity: 1;
+            }
+
+            /* --- HERO SECTION --- */
+            .hero {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 4rem 10%;
+                min-height: 80vh;
+                gap: 2rem;
+            }
+
+            .hero-content {
+                flex: 1;
+                max-width: 600px;
+            }
+
+            .hero-content h1 {
+                font-size: 3.8rem;
+                font-weight: 800;
+                margin-bottom: 1.5rem;
+                line-height: 1.1;
+                color: var(--dark);
+                background: linear-gradient(to right, #0f172a, #6366f1);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+
+            .hero-content p {
+                font-size: 1.25rem;
+                color: var(--gray);
+                margin-bottom: 2.5rem;
+            }
+
+            /* --- STYLISH BUTTON --- */
+            .cta-button {
+                background: var(--primary);
+                color: white;
+                padding: 1.1rem 2.2rem;
+                border-radius: 12px;
+                text-decoration: none;
+                font-weight: 600;
+                display: inline-block;
+                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+            }
+
+            .cta-button:hover {
+                background: var(--primary-dark);
+                transform: translateY(-3px);
+                box-shadow: 0 20px 25px -5px rgba(99, 102, 241, 0.4);
+            }
+
+            .hero-image {
+                flex: 1;
+                display: flex;
+                justify-content: center;
+            }
+
+            .hero-image img {
+                max-width: 100%;
+                height: auto;
+                border-radius: 24px;
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+        transition: transform 0.5s ease;
+            }
+
+            .hero-image img:hover {
+                transform: scale(1.02) rotate(1deg);
+            }
+
+            @media (max-width: 968px) {
+                .hero {
+                    flex-direction: column;
+                    text-align: center;
+                    padding-top: 2rem;
+                }        
+                .hero-content h1 {
+                    font-size: 2.8rem;
+                }
+            }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="glxavor.html" class="logo">Խնդիրներ</a>
+    <ul class="nav-links">
+        <li><a href="glxavor.html">Գլխավոր</a></li>
+        <li><a href="about.html">Մեր մասին</a></li>
+        <li><a href="xndirner.html">Խնդիրներ</a></li>
+    </ul>
+</nav>
+
+ 
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>հեշտ</h1>
+            <a href="hesht.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://preview.redd.it/gd-difficulty-face-but-hard-version-v0-s17kumow9mtc1.png?width=1000&format=png&auto=webp&s=6f8f22afecc039d7226823d5d8a08bc5316daaef">
+        </div>
+    </header>
+        <header class="hero">
+        <div class="hero-content">
+            <h1>միջին</h1>
+            <a href="mijin.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://preview.redd.it/gd-difficulty-face-but-hard-version-v0-p1j5md0x9mtc1.png?width=1000&format=png&auto=webp&s=c7381df220a0e9cd6bdc00015e814819cab617de" alt="Pythagoras Music Theory">
+        </div>
+         </header>
+         <header class="hero">
+        <div class="hero-content">
+            <h1>դժվար</h1>
+            <a href="djvar.html" class="cta-button">Անցնել →</a>
+        </div>
+        <div class="hero-image">
+             <img src="https://preview.redd.it/gd-difficulty-face-but-hard-version-v0-umvo9u3x9mtc1.png?width=1000&format=png&auto=webp&s=d88e8a42d40cbcbeceb4346db7df64e1aecfa38f">
+
+           
+        </div>
+    </header>
+</body>
+</html>
